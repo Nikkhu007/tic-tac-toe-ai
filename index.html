@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>⚡ Tic Tac Toe AI</h1>
+
+    <div class="mode">
+      <button onclick="setMode('pvp')">Player vs Player</button>
+      <button onclick="setMode('ai')">Player vs AI</button>
+    </div>
+
+    <div id="status">Player X's Turn</div>
+
+    <div class="board" id="board">
+      <!-- 9 cells -->
+    </div>
+
+    <button class="reset" onclick="resetGame()">Reset Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
